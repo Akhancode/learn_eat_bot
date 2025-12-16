@@ -12,13 +12,9 @@ store_react.init().then(() => {
 });
 
 const GROUP_A_ID = -5034711920; // group source_learn_eat
-const GROUP_B_ID = -5026153743; // public group
+const GROUP_B_ID = -1003405282457; // public group
 
-// command → file message_id in Group B
-const FILE_MAP = {
-  send_file_1: 123,
-  send_file_2: 456,
-};
+
 /**
  * ======================
  * SAFE ASYNC WRAPPER
